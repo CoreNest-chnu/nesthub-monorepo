@@ -14,6 +14,8 @@ on:
       - 'charts/**'
       # Lab 8 serverless API: deployed to LocalStack by its own script.
       - 'serverless/**'
+      # Lab 9: nginx + docker compose, run locally.
+      - 'balancing/**'
   pull_request:
     branches: [main, develop]
     paths-ignore: *gitops-paths

@@ -744,6 +744,8 @@ docker compose -f serverless/docker-compose.yaml up -d --wait
 ./serverless/scripts/smoke-test.sh    # create / get / list / delete with curl
 ```
 
+[`balancing/`](balancing) runs the same API as three containers behind nginx (load balancing, failure and recovery experiments): see [`balancing/README.md`](balancing/README.md).
+
 ---
 
 ## 📜 Scripts Reference
@@ -774,6 +776,7 @@ nesthub-monorepo/
 │   │   └── src/              # Modules: auth, products, cart, orders, admin
 │   └── web/                  # Next.js frontend (App Router)
 ├── serverless/               # Reviews API: Lambda + API Gateway + DynamoDB on LocalStack
+├── balancing/                # The same API: 3 containers behind nginx
 ├── packages/
 │   ├── api-client/           # Auto-generated TanStack Query hooks
 │   │   ├── scripts/
