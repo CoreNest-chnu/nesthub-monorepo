@@ -1,0 +1,17 @@
+# Lab 10: the system of lab 9 with CloudWatch metrics and fault injection on.
+# An override, used together with the lab 9 file:
+#
+#   docker compose -f balancing/compose.yaml -f monitoring/compose.yaml up -d --build --wait
+x-monitored: &monitored
+  image: nesthub-reviews:lab10
+  environment:
+    METRICS_NAMESPACE: NestHub/Reviews
+    SERVICE_NAME: reviews-api
+    CHAOS_ENABLED: "1"
+
+services:
+  table-init:
+    image: nesthub-reviews:lab10
+  app1: *monitored
+  app2: *monitored
+  app3: *monitored

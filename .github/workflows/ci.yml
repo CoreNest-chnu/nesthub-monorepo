@@ -16,6 +16,8 @@ on:
       - 'serverless/**'
       # Lab 9: nginx + docker compose, run locally.
       - 'balancing/**'
+      # Lab 10: CloudWatch metrics and alarms in LocalStack, run locally.
+      - 'monitoring/**'
   pull_request:
     branches: [main, develop]
     paths-ignore: *gitops-paths

@@ -746,6 +746,8 @@ docker compose -f serverless/docker-compose.yaml up -d --wait
 
 [`balancing/`](balancing) runs the same API as three containers behind nginx (load balancing, failure and recovery experiments): see [`balancing/README.md`](balancing/README.md).
 
+[`monitoring/`](monitoring) adds CloudWatch metrics, alarms with SNS notifications, a load and failure scenario and charts: see [`monitoring/README.md`](monitoring/README.md).
+
 ---
 
 ## 📜 Scripts Reference
@@ -777,6 +779,7 @@ nesthub-monorepo/
 │   └── web/                  # Next.js frontend (App Router)
 ├── serverless/               # Reviews API: Lambda + API Gateway + DynamoDB on LocalStack
 ├── balancing/                # The same API: 3 containers behind nginx
+├── monitoring/               # CloudWatch metrics, alarms and load scenarios
 ├── packages/
 │   ├── api-client/           # Auto-generated TanStack Query hooks
 │   │   ├── scripts/

@@ -12,6 +12,7 @@
     "destroy": "./scripts/destroy.sh"
   },
   "devDependencies": {
+    "@aws-sdk/client-cloudwatch": "^3.1178.0",
     "@aws-sdk/client-dynamodb": "^3.1178.0",
     "@aws-sdk/lib-dynamodb": "^3.1178.0"
   }

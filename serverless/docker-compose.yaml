@@ -10,7 +10,8 @@ services:
     ports:
       - "127.0.0.1:4566:4566"
     environment:
-      SERVICES: lambda,apigateway,dynamodb,iam,sts,logs
+      # cloudwatch, sns, sqs: lab 10 (metrics, alarms and their notifications).
+      SERVICES: lambda,apigateway,dynamodb,iam,sts,logs,cloudwatch,sns,sqs
       # Region used by the deploy script and by the Lambda function.
       AWS_DEFAULT_REGION: eu-central-1
       DEBUG: "0"
