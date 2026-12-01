@@ -4,7 +4,7 @@
   "type": "module",
   "description": "NestHub product reviews API: AWS Lambda + API Gateway + DynamoDB, deployed to LocalStack (lab 8)",
   "scripts": {
-    "test": "node --test 'lambda/**/*.test.mjs'",
+    "test": "node --test '{lambda,container}/**/*.test.mjs'",
     "localstack:up": "docker compose up -d --wait",
     "localstack:down": "docker compose down",
     "deploy": "./scripts/deploy.sh",
