@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 1098" width="1180" height="1098" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<title>CloudWatch metrics of the reviews API during the load scenario</title>
+<rect width="1180" height="1098" fill="#fcfcfb"/>
+<text x="74" y="30" fill="#0b0b0b" font-size="17" font-weight="600" text-anchor="start">Reviews API during the load scenario (CloudWatch, 10 s periods)</text>
+<rect x="74" y="46" width="135.25" height="1018" fill="#f3f2ee"/><text x="141.625" y="64" fill="#0b0b0b" font-size="13" font-weight="600" text-anchor="middle">Normal</text>
+<text x="276.875" y="64" fill="#0b0b0b" font-size="13" font-weight="600" text-anchor="middle">High load</text>
+<rect x="344.5" y="46" width="135.25" height="1018" fill="#f3f2ee"/><text x="412.125" y="64" fill="#0b0b0b" font-size="13" font-weight="600" text-anchor="middle">Overload</text>
+<text x="547.375" y="64" fill="#0b0b0b" font-size="13" font-weight="600" text-anchor="middle">Recovery</text>
+<rect x="615" y="46" width="135.25" height="1018" fill="#f3f2ee"/><text x="682.625" y="64" fill="#0b0b0b" font-size="13" font-weight="600" text-anchor="middle">Errors 30%</text>
+<text x="817.875" y="64" fill="#0b0b0b" font-size="13" font-weight="600" text-anchor="middle">Recovery</text>
+<rect x="885.5" y="46" width="135.25" height="1018" fill="#f3f2ee"/><text x="953.125" y="64" fill="#0b0b0b" font-size="13" font-weight="600" text-anchor="middle">Delay 600 ms</text>
+<text x="1088.375" y="64" fill="#0b0b0b" font-size="13" font-weight="600" text-anchor="middle">Recovery</text>
+<line x1="74" x2="1156" y1="258" y2="258" stroke="#e8e7e3"/>
+<text x="64" y="262" fill="#8a8984" font-size="12" font-weight="400" text-anchor="end">0</text>
+<line x1="74" x2="1156" y1="220.5" y2="220.5" stroke="#e8e7e3"/>
+<text x="64" y="224.5" fill="#8a8984" font-size="12" font-weight="400" text-anchor="end">250</text>
+<line x1="74" x2="1156" y1="183" y2="183" stroke="#e8e7e3"/>
+<text x="64" y="187" fill="#8a8984" font-size="12" font-weight="400" text-anchor="end">500</text>
+<line x1="74" x2="1156" y1="145.5" y2="145.5" stroke="#e8e7e3"/>
+<text x="64" y="149.5" fill="#8a8984" font-size="12" font-weight="400" text-anchor="end">750</text>
+<line x1="74" x2="1156" y1="108" y2="108" stroke="#e8e7e3"/>
+<text x="64" y="112" fill="#8a8984" font-size="12" font-weight="400" text-anchor="end">1,000</text>
+<text x="74" y="92" fill="#0b0b0b" font-size="15" font-weight="600" text-anchor="start">Requests per second</text>
+<path d="M85.3,255.0L107.8,255.0L130.4,255.0L152.9,255.0L175.4,255.0L198.0,255.6L220.5,228.3L243.1,227.4L265.6,228.3L288.1,228.3L310.7,227.4L333.2,233.7L355.8,145.4L378.3,143.2L400.9,143.8L423.4,142.1L445.9,144.0L468.5,159.3L491.0,255.0L513.6,255.0L536.1,255.0L558.6,255.0L581.2,255.0L603.7,255.6L626.3,255.0L648.8,255.0L671.4,255.0L693.9,255.0L716.4,255.0L739.0,255.6L761.5,255.0L784.1,255.0L806.6,255.0L829.1,255.0L851.7,255.0L874.2,255.6L896.8,255.0L919.3,255.0L941.9,255.0L964.4,255.0L986.9,255.0L1009.5,255.6L1032.0,255.0L1054.6,255.0L1077.1,255.0L1099.6,255.0L1122.2,255.0L1144.7,255.6" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="74" x2="1156" y1="472" y2="472" stroke="#e8e7e3"/>
+<text x="64" y="476" fill="#8a8984" font-size="12" font-weight="400" text-anchor="end">0%</text>
+<line x1="74" x2="1156" y1="434.5" y2="434.5" stroke="#e8e7e3"/>
+<text x="64" y="438.5" fill="#8a8984" font-size="12" font-weight="400" text-anchor="end">10%</text>
+<line x1="74" x2="1156" y1="397" y2="397" stroke="#e8e7e3"/>
+<text x="64" y="401" fill="#8a8984" font-size="12" font-weight="400" text-anchor="end">20%</text>
+<line x1="74" x2="1156" y1="359.5" y2="359.5" stroke="#e8e7e3"/>
+<text x="64" y="363.5" fill="#8a8984" font-size="12" font-weight="400" text-anchor="end">30%</text>
+<line x1="74" x2="1156" y1="322" y2="322" stroke="#e8e7e3"/>
+<text x="64" y="326" fill="#8a8984" font-size="12" font-weight="400" text-anchor="end">40%</text>
+<text x="74" y="306" fill="#0b0b0b" font-size="15" font-weight="600" text-anchor="start">Error rate (share of 5xx)</text>
+<line x1="74" x2="1156" y1="453.25" y2="453.25" stroke="#d03b3b" stroke-width="1"/>
+<text x="80" y="448.25" fill="#52514e" font-size="12" font-weight="400" text-anchor="start">alarm threshold 5%</text>
+<path d="M85.3,472.0L107.8,472.0L130.4,472.0L152.9,472.0L175.4,472.0L198.0,472.0L220.5,472.0L243.1,472.0L265.6,472.0L288.1,472.0L310.7,472.0L333.2,472.0L355.8,472.0L378.3,472.0L400.9,472.0L423.4,472.0L445.9,472.0L468.5,472.0L491.0,472.0L513.6,472.0L536.1,472.0L558.6,472.0L581.2,472.0L603.7,472.0L626.3,352.0L648.8,344.5L671.4,367.0L693.9,361.4L716.4,353.9L739.0,368.9L761.5,472.0L784.1,472.0L806.6,472.0L829.1,472.0L851.7,472.0L874.2,472.0L896.8,472.0L919.3,472.0L941.9,472.0L964.4,472.0L986.9,472.0L1009.5,472.0L1032.0,472.0L1054.6,472.0L1077.1,472.0L1099.6,472.0L1122.2,472.0L1144.7,472.0" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="74" x2="1156" y1="686" y2="686" stroke="#e8e7e3"/>
+<text x="64" y="690" fill="#8a8984" font-size="12" font-weight="400" text-anchor="end">0</text>
+<line x1="74" x2="1156" y1="648.5" y2="648.5" stroke="#e8e7e3"/>
+<text x="64" y="652.5" fill="#8a8984" font-size="12" font-weight="400" text-anchor="end">250</text>
+<line x1="74" x2="1156" y1="611" y2="611" stroke="#e8e7e3"/>
+<text x="64" y="615" fill="#8a8984" font-size="12" font-weight="400" text-anchor="end">500</text>
+<line x1="74" x2="1156" y1="573.5" y2="573.5" stroke="#e8e7e3"/>
+<text x="64" y="577.5" fill="#8a8984" font-size="12" font-weight="400" text-anchor="end">750</text>
+<line x1="74" x2="1156" y1="536" y2="536" stroke="#e8e7e3"/>
+<text x="64" y="540" fill="#8a8984" font-size="12" font-weight="400" text-anchor="end">1,000</text>
+<text x="74" y="520" fill="#0b0b0b" font-size="15" font-weight="600" text-anchor="start">Average latency, ms</text>
+<line x1="74" x2="1156" y1="641" y2="641" stroke="#d03b3b" stroke-width="1"/>
+<text x="80" y="636" fill="#52514e" font-size="12" font-weight="400" text-anchor="start">alarm threshold 300 ms</text>
+<path d="M85.3,679.9L107.8,681.3L130.4,681.4L152.9,681.4L175.4,680.7L198.0,680.4L220.5,675.4L243.1,674.9L265.6,674.6L288.1,674.7L310.7,675.0L333.2,675.6L355.8,609.2L378.3,607.9L400.9,607.6L423.4,608.4L445.9,607.4L468.5,608.3L491.0,681.3L513.6,681.3L536.1,681.0L558.6,681.5L581.2,681.0L603.7,681.1L626.3,683.9L648.8,683.7L671.4,682.1L693.9,682.9L716.4,683.0L739.0,683.2L761.5,681.5L784.1,680.8L806.6,680.7L829.1,681.4L851.7,680.9L874.2,681.7L896.8,590.2L919.3,590.8L941.9,590.9L964.4,591.1L986.9,591.1L1009.5,591.0L1032.0,680.9L1054.6,680.9L1077.1,681.1L1099.6,680.7L1122.2,681.8L1144.7,681.2" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="74" x2="1156" y1="900" y2="900" stroke="#e8e7e3"/>
+<text x="64" y="904" fill="#8a8984" font-size="12" font-weight="400" text-anchor="end">0</text>
+<line x1="74" x2="1156" y1="862.5" y2="862.5" stroke="#e8e7e3"/>
+<text x="64" y="866.5" fill="#8a8984" font-size="12" font-weight="400" text-anchor="end">125</text>
+<line x1="74" x2="1156" y1="825" y2="825" stroke="#e8e7e3"/>
+<text x="64" y="829" fill="#8a8984" font-size="12" font-weight="400" text-anchor="end">250</text>
+<line x1="74" x2="1156" y1="787.5" y2="787.5" stroke="#e8e7e3"/>
+<text x="64" y="791.5" fill="#8a8984" font-size="12" font-weight="400" text-anchor="end">375</text>
+<line x1="74" x2="1156" y1="750" y2="750" stroke="#e8e7e3"/>
+<text x="64" y="754" fill="#8a8984" font-size="12" font-weight="400" text-anchor="end">500</text>
+<text x="74" y="734" fill="#0b0b0b" font-size="15" font-weight="600" text-anchor="start">Requests per second by instance</text>
+<line x1="1099.2" x2="1115.2" y1="730" y2="730" stroke="#1baf7a" stroke-width="2" stroke-dasharray="2 5"/>
+<text x="1120.2" y="734" fill="#52514e" font-size="12" font-weight="400" text-anchor="start">app3</text>
+<line x1="1042.4" x2="1058.4" y1="730" y2="730" stroke="#eb6834" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="1063.4" y="734" fill="#52514e" font-size="12" font-weight="400" text-anchor="start">app2</text>
+<line x1="985.6000000000001" x2="1001.6000000000001" y1="730" y2="730" stroke="#2a78d6" stroke-width="2"/>
+<text x="1006.6000000000001" y="734" fill="#52514e" font-size="12" font-weight="400" text-anchor="start">app1</text>
+<path d="M85.3,898.0L107.8,898.0L130.4,898.0L152.9,898.0L175.4,898.0L198.0,898.4L220.5,880.2L243.1,879.6L265.6,880.2L288.1,880.2L310.7,879.6L333.2,883.8L355.8,825.0L378.3,823.3L400.9,823.9L423.4,822.9L445.9,824.0L468.5,834.1L491.0,898.0L513.6,898.0L536.1,898.0L558.6,898.0L581.2,898.0L603.7,898.4L626.3,898.0L648.8,898.0L671.4,897.5L693.9,898.0L716.4,898.0L739.0,898.4L761.5,898.0L784.1,898.0L806.6,898.0L829.1,898.0L851.7,898.0L874.2,898.4L896.8,898.0L919.3,898.0L941.9,898.0L964.4,898.0L986.9,898.0L1009.5,898.4L1032.0,898.0L1054.6,898.0L1077.1,898.0L1099.6,898.0L1122.2,898.0L1144.7,898.4" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M85.3,898.0L107.8,898.0L130.4,898.0L152.9,898.0L175.4,898.0L198.0,898.4L220.5,880.2L243.1,879.6L265.6,880.2L288.1,880.2L310.7,879.6L333.2,883.8L355.8,824.3L378.3,823.5L400.9,823.8L423.4,822.6L445.9,824.1L468.5,835.0L491.0,898.0L513.6,898.0L536.1,898.0L558.6,898.0L581.2,898.0L603.7,898.4L626.3,898.0L648.8,898.0L671.4,899.1L693.9,898.0L716.4,898.0L739.0,898.4L761.5,898.0L784.1,898.0L806.6,898.0L829.1,898.0L851.7,898.0L874.2,898.4L896.8,898.0L919.3,898.0L941.9,898.0L964.4,898.0L986.9,898.0L1009.5,898.4L1032.0,898.0L1054.6,898.0L1077.1,898.0L1099.6,898.0L1122.2,898.0L1144.7,898.4" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<path d="M85.3,898.0L107.8,898.0L130.4,898.0L152.9,898.0L175.4,898.0L198.0,898.4L220.5,880.2L243.1,879.6L265.6,880.2L288.1,880.2L310.7,879.6L333.2,883.8L355.8,825.5L378.3,823.5L400.9,824.0L423.4,822.8L445.9,823.9L468.5,833.5L491.0,898.0L513.6,898.0L536.1,898.0L558.6,898.0L581.2,898.0L603.7,898.4L626.3,898.0L648.8,898.0L671.4,897.5L693.9,898.0L716.4,898.0L739.0,898.4L761.5,898.0L784.1,898.0L806.6,898.0L829.1,898.0L851.7,898.0L874.2,898.4L896.8,898.0L919.3,898.0L941.9,898.0L964.4,898.0L986.9,898.0L1009.5,898.4L1032.0,898.0L1054.6,898.0L1077.1,898.0L1099.6,898.0L1122.2,898.0L1144.7,898.4" fill="none" stroke="#1baf7a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 5"/>
+<text x="74" y="948" fill="#0b0b0b" font-size="15" font-weight="600" text-anchor="start">Alarm states</text>
+<text x="74" y="972" fill="#52514e" font-size="12" font-weight="400" text-anchor="start">high-error-rate</text>
+<rect x="74" y="978" width="587.3699083333335" height="20" rx="4" fill="#e8e7e3"/>
+<text x="368.6849541666667" y="992" fill="#52514e" font-size="12" font-weight="400" text-anchor="middle">OK</text>
+<rect x="663.3699083333335" y="978" width="178.21160833333317" height="20" rx="4" fill="#d03b3b"/>
+<text x="753.4757125000001" y="992" fill="#fff" font-size="12" font-weight="600" text-anchor="middle">⚠ ALARM</text>
+<rect x="843.5815166666666" y="978" width="310.41848333333337" height="20" rx="4" fill="#e8e7e3"/>
+<text x="999.7907583333333" y="992" fill="#52514e" font-size="12" font-weight="400" text-anchor="middle">OK</text>
+<text x="74" y="1022" fill="#52514e" font-size="12" font-weight="400" text-anchor="start">high-latency</text>
+<rect x="74" y="1028" width="338.95623333333333" height="20" rx="4" fill="#e8e7e3"/>
+<text x="244.47811666666666" y="1042" fill="#52514e" font-size="12" font-weight="400" text-anchor="middle">OK</text>
+<rect x="414.95623333333333" y="1028" width="156.0576583333334" height="20" rx="4" fill="#d03b3b"/>
+<text x="493.9850625" y="1042" fill="#fff" font-size="12" font-weight="600" text-anchor="middle">⚠ ALARM</text>
+<rect x="573.0138916666667" y="1028" width="358.66892083333323" height="20" rx="4" fill="#e8e7e3"/>
+<text x="753.3483520833333" y="1042" fill="#52514e" font-size="12" font-weight="400" text-anchor="middle">OK</text>
+<rect x="933.6828125" y="1028" width="178.43251666666674" height="20" rx="4" fill="#d03b3b"/>
+<text x="1023.8990708333333" y="1042" fill="#fff" font-size="12" font-weight="600" text-anchor="middle">⚠ ALARM</text>
+<rect x="1114.1153291666667" y="1028" width="39.8846708333333" height="20" rx="4" fill="#e8e7e3"/>
+<text x="74" y="1078" fill="#8a8984" font-size="12" font-weight="400" text-anchor="middle">0:00</text>
+<text x="209.25" y="1078" fill="#8a8984" font-size="12" font-weight="400" text-anchor="middle">1:00</text>
+<text x="344.5" y="1078" fill="#8a8984" font-size="12" font-weight="400" text-anchor="middle">2:00</text>
+<text x="479.75" y="1078" fill="#8a8984" font-size="12" font-weight="400" text-anchor="middle">3:00</text>
+<text x="615" y="1078" fill="#8a8984" font-size="12" font-weight="400" text-anchor="middle">4:00</text>
+<text x="750.25" y="1078" fill="#8a8984" font-size="12" font-weight="400" text-anchor="middle">5:00</text>
+<text x="885.5" y="1078" fill="#8a8984" font-size="12" font-weight="400" text-anchor="middle">6:00</text>
+<text x="1020.75" y="1078" fill="#8a8984" font-size="12" font-weight="400" text-anchor="middle">7:00</text>
+<text x="1156" y="1078" fill="#8a8984" font-size="12" font-weight="400" text-anchor="middle">8:00</text>
+</svg>

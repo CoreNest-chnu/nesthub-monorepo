@@ -6,10 +6,13 @@
 //   GET /health               health check
 //   GET /whoami               which instance answered
 //   GET /work                 CPU-bound request (~10-20 ms), for load tests
+//   GET|PUT /admin/chaos      injected errors and delays, only with CHAOS_ENABLED=1
+//                             (nginx does not pass /admin/ on)
 //
 // Every response carries X-Instance-Id.
 import { pbkdf2 } from 'node:crypto'
 import { createServer } from 'node:http'
+import { setTimeout as sleep } from 'node:timers/promises'
 import { promisify } from 'node:util'
 
 const pbkdf2Async = promisify(pbkdf2)
@@ -40,8 +43,37 @@ async function readBody(req) {
   return Buffer.concat(chunks).toString('utf8')
 }
 
-export function createApp({ instanceId, handler }) {
+// Not business traffic: neither measured nor affected by injected failures.
+const isServicePath = (pathname) =>
+  pathname === '/health' || pathname.startsWith('/admin/')
+
+// Validates the body of PUT /admin/chaos; throws a 400.
+function parseChaos(body) {
+  const bad = (message) => Object.assign(new Error(message), { status: 400 })
+  let input
+  try {
+    input = JSON.parse(body)
+  } catch {
+    throw bad('Body must be valid JSON')
+  }
+  const { failRate = 0, delayMs = 0 } = input ?? {}
+  if (!(failRate >= 0 && failRate <= 1))
+    throw bad('failRate must be from 0 to 1')
+  if (!(Number.isInteger(delayMs) && delayMs >= 0 && delayMs <= 10000)) {
+    throw bad('delayMs must be an integer from 0 to 10000')
+  }
+  return { failRate, delayMs }
+}
+
+export function createApp({
+  instanceId,
+  handler,
+  metrics,
+  chaosEnabled = false,
+  random = Math.random,
+}) {
   let draining = false
+  let chaos = { failRate: 0, delayMs: 0 }
 
   const send = (res, status, body) => {
     res.writeHead(status, { 'Content-Type': 'application/json' })
@@ -68,6 +100,14 @@ export function createApp({ instanceId, handler }) {
             uptime_s: Math.round(process.uptime()),
           })
     }
+    if (chaosEnabled && url.pathname === '/admin/chaos') {
+      if (req.method === 'PUT') chaos = parseChaos(await readBody(req))
+      return send(res, 200, { instance: instanceId, ...chaos })
+    }
+    if (chaos.delayMs > 0) await sleep(chaos.delayMs)
+    if (random() < chaos.failRate)
+      return send(res, 500, { error: 'Injected failure' })
+
     if (req.method === 'GET' && url.pathname === '/whoami') {
       return send(res, 200, { instance: instanceId })
     }
@@ -94,6 +134,15 @@ export function createApp({ instanceId, handler }) {
 
   const server = createServer((req, res) => {
     res.setHeader('X-Instance-Id', instanceId)
+    const started = performance.now()
+    res.on('finish', () => {
+      if (metrics && !isServicePath(req.url.split('?')[0])) {
+        metrics.record({
+          status: res.statusCode,
+          durationMs: performance.now() - started,
+        })
+      }
+    })
     route(req, res).catch((err) => {
       const status = err.status ?? (err instanceof URIError ? 400 : 500)
       if (status === 500)
